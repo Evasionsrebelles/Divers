@@ -1,13 +1,6 @@
 {
     "events": [
         {
-            "title": "Pirates of Tokyo Bay: English & Japanese Improv Comedy 16th Anniversary Show",
-            "description": "The Pirates of Tokyo Bay presents bilingual improv comedy shows every month in Shibuya.",
-            "date": "Sun, Nov\n\t\t\t\t29",
-            "link": "https:\/\/tokyocheapo.com\/events\/events\/pirates-tokyo-bay-bilingual-comedy-show\/",
-            "raw_text": "Sun, Nov 29 Featured Pirates of Tokyo Bay: English & Japanese Improv Comedy 16th Anniversary Show The Pirates of Tokyo Bay presents bilingual improv comedy shows every month in Shibuya. Read more 7:30pm – 9:15pm ¥2,500 (advance sales)¥2,500 (at the door) Comedy Ebisu"
-        },
-        {
             "title": "Shibuya Anime Music Night: Live Band + Glow Stick Dance (Wotagei)",
             "description": "Anime songs played live by a real band in a Shibuya basement.",
             "date": "Tue, Dec\n\t\t\t\t01",
@@ -36,123 +29,11 @@
             "raw_text": "Nov 25 ~ Feb 21 2027 Featured Tim Burton’s Labyrinth The weird and wonderful worlds of Edward Scissorhands, Beetlejuice, and The Nightmare Before Christmas are heading to Toyosu this winter. Tim Burton’s Labyrinth, the immersive exhibition … Read more ¥2,200 – ¥10,000 Art Toyosu"
         },
         {
-            "title": "Fuji-Kawaguchiko Fall Leaves Festival",
-            "description": "Revel in a traditional Japanese festival under the autumn leaves. Crowds will flock to the food, performances and illuminations.",
-            "date": "Nov 7\n\t\t\t\t\t~\n\t\t\t\t\tNov 29",
-            "link": "https:\/\/tokyocheapo.com\/events\/events\/fuji-kawaguchiko-fall-leaves-festival\/",
-            "raw_text": "Nov 7 ~ Nov 29 Fuji-Kawaguchiko Fall Leaves Festival Revel in a traditional Japanese festival under the autumn leaves. Crowds will flock to the food, performances and illuminations. Read more 9:00am – 9:00pm Free Festival Kawaguchi"
-        },
-        {
-            "title": "Roof Park Art Fes on the KK Line (Tokyo Sky Corridor)",
-            "description": "Glowing sculptures and a timber-and-acrobats circus on Ginza's retired expressway, open on foot for nine nights.",
-            "date": "Nov 21\n\t\t\t\t\t~\n\t\t\t\t\tNov 29",
-            "link": "https:\/\/tokyocheapo.com\/events\/events\/roof-park-art-fes-kk-line\/",
-            "raw_text": "Nov 21 ~ Nov 29 Roof Park Art Fes on the KK Line (Tokyo Sky Corridor) Glowing sculptures and a timber-and-acrobats circus on Ginza's retired expressway, open on foot for nine nights. Read more 5:00pm – 8:30pm ¥800 – ¥1,500 Festival Show Ginza Shimbashi"
-        },
-        {
-            "title": "Legend Research: Pokémon Statue Trail in Nihonbashi and Yaesu",
-            "description": "19 legendary Pokémon statues by Tokyo Station, free to see; the puzzle trail costs extra.",
-            "date": "Sep 9\n\t\t\t\t\t~\n\t\t\t\t\tNov 29",
-            "link": "https:\/\/tokyocheapo.com\/events\/events\/legend-research-nihonbashi-yaesu\/",
-            "raw_text": "Sep 9 ~ Nov 29 Legend Research: Pokémon Statue Trail in Nihonbashi and Yaesu 19 legendary Pokémon statues by Tokyo Station, free to see; the puzzle trail costs extra. Read more Free Anime Nihonbashi Yaesu"
-        },
-        {
-            "title": "NHK Trophy 2026: ISU Grand Prix Figure Skating in Tokyo",
-            "description": "Grand Prix figure skating, bouquets on the ice, and an English ticket route for overseas fans.",
-            "date": "Nov 27\n\t\t\t\t\t~\n\t\t\t\t\tNov 29",
-            "link": "https:\/\/tokyocheapo.com\/events\/events\/nhk-trophy-isu-grand-prix-figure-skating\/",
-            "raw_text": "Nov 27 ~ Nov 29 NHK Trophy 2026: ISU Grand Prix Figure Skating in Tokyo Grand Prix figure skating, bouquets on the ice, and an English ticket route for overseas fans. Read more 12:35pm – 10:00pm ¥4,000 – ¥18,000 Sport Chofu"
-        },
-        {
-            "title": "Hibiya Art Park 2026: Timeless Phenomena",
-            "description": "Three artists, works scattered around a central Tokyo park, and no ticket needed.",
-            "date": "Nov 13\n\t\t\t\t\t~\n\t\t\t\t\tNov 29",
-            "link": "https:\/\/tokyocheapo.com\/events\/events\/hibiya-art-park\/",
-            "raw_text": "Nov 13 ~ Nov 29 Hibiya Art Park 2026: Timeless Phenomena Three artists, works scattered around a central Tokyo park, and no ticket needed. Read more 9:00am – 9:00pm Free Hibiya"
-        },
-        {
-            "title": "Shōwa Kinen Park Autumn Night Walk",
-            "description": "Shōwa Kinen Park invites the public for a nighttime stroll to see their ginkgo trees lit up in peak fall colors.",
-            "date": "Oct 29\n\t\t\t\t\t~\n\t\t\t\t\tNov 29",
-            "link": "https:\/\/tokyocheapo.com\/events\/events\/showa-kinen-park-autumn-night-walk\/",
-            "raw_text": "Oct 29 ~ Nov 29 Shōwa Kinen Park Autumn Night Walk Shōwa Kinen Park invites the public for a nighttime stroll to see their ginkgo trees lit up in peak fall colors. Read more 4:30pm – 8:30pm ¥450 – ¥1,750 Illumination Nature Tachikawa"
-        },
-        {
-            "title": "Philippine Festival",
-            "description": "One of Japan's biggest events of the year celebrating the Philippines.",
-            "date": "Nov 28\n\t\t\t\t\t~\n\t\t\t\t\tNov 29",
-            "link": "https:\/\/tokyocheapo.com\/events\/events\/philippine-festival\/",
-            "raw_text": "Nov 28 ~ Nov 29 Philippine Festival One of Japan's biggest events of the year celebrating the Philippines. Read more 9:00am – 8:00pm Free Festival Yoyogi"
-        },
-        {
-            "title": "Meiji Jingu Gaien Autumn Leaves Illumination",
-            "description": "In late fall the ginkgo trees in Meiji Jingū Shrine's outer gardens turn bright yellow.",
-            "date": "Nov 21\n\t\t\t\t\t~\n\t\t\t\t\tNov 29",
-            "link": "https:\/\/tokyocheapo.com\/events\/events\/jingugaien-itcho-festival\/",
-            "raw_text": "Nov 21 ~ Nov 29 Meiji Jingu Gaien Autumn Leaves Illumination ★ Staff recommendation In late fall the ginkgo trees in Meiji Jingū Shrine's outer gardens turn bright yellow. Read more 4:30pm – 7:30pm Free Festival Jingugaien"
-        },
-        {
-            "title": "Takao Beer Mount",
-            "description": "Takao Beer Mount is easily the highest beer garden in Tokyo.",
-            "date": "May 30\n\t\t\t\t\t~\n\t\t\t\t\tNov 29",
-            "link": "https:\/\/tokyocheapo.com\/events\/events\/mt-takao-beer-mount\/",
-            "raw_text": "May 30 ~ Nov 29 Takao Beer Mount Takao Beer Mount is easily the highest beer garden in Tokyo. Read more 12:00pm – 9:00pm ¥500 – ¥5,000 Beer Food Hachiōji"
-        },
-        {
-            "title": "Kunisada & Kuniyoshi: Shinjuku Kabukichō Shunga Exhibition",
-            "description": "Edo-period erotic art in the middle of Kabukichō, open until 9 p.m.",
-            "date": "Oct 3\n\t\t\t\t\t~\n\t\t\t\t\tNov 29",
-            "link": "https:\/\/tokyocheapo.com\/events\/events\/shinjuku-kabukicho-shunga-exhibition\/",
-            "raw_text": "Oct 3 ~ Nov 29 Kunisada & Kuniyoshi: Shinjuku Kabukichō Shunga Exhibition Edo-period erotic art in the middle of Kabukichō, open until 9 p.m. Read more ¥1,200 – ¥2,200 Art Shinjuku"
-        },
-        {
-            "title": "Sengoku Warlords Expo 2026",
-            "description": "A festival celebrating the history of Japan's legendary samurai.",
-            "date": "Nov 26\n\t\t\t\t\t~\n\t\t\t\t\tNov 29",
-            "link": "https:\/\/tokyocheapo.com\/events\/events\/samurai-festival\/",
-            "raw_text": "Nov 26 ~ Nov 29 Sengoku Warlords Expo 2026 A festival celebrating the history of Japan's legendary samurai. Read more 10:00am – 6:00pm Free Festival Ueno"
-        },
-        {
-            "title": "EDO WAVE 2026: Tokyo International Music Fest",
-            "description": "Explore some of Tokyo's best music and art at this unique music event.",
-            "date": "Sun, Nov\n\t\t\t\t29",
-            "link": "https:\/\/tokyocheapo.com\/events\/events\/edo-wave\/",
-            "raw_text": "Sun, Nov 29 EDO WAVE 2026: Tokyo International Music Fest Explore some of Tokyo's best music and art at this unique music event. Read more 2:30pm – 10:00pm ¥3,300 (advance sales)¥4,000 (at the door) Music Kabukichō Shinjuku"
-        },
-        {
-            "title": "UNU Farmers Market",
-            "description": "Pick up fresh veg and much, much more.",
-            "date": "Nov 28\n\t\t\t\t\t~\n\t\t\t\t\tNov 29",
-            "link": "https:\/\/tokyocheapo.com\/events\/events\/unu-farmers-market\/",
-            "raw_text": "Nov 28 ~ Nov 29 UNU Farmers Market Pick up fresh veg and much, much more. Read more 10:00am – 4:00pm Free Market Shibuya"
-        },
-        {
-            "title": "Inokashira Park Art Markets",
-            "description": "The market is all about connecting visitors with independent artists.",
-            "date": "Nov 28\n\t\t\t\t\t~\n\t\t\t\t\tNov 29",
-            "link": "https:\/\/tokyocheapo.com\/events\/events\/inokashira-park-art-markets\/",
-            "raw_text": "Nov 28 ~ Nov 29 Inokashira Park Art Markets The market is all about connecting visitors with independent artists. Read more 10:00am – 4:00pm Free Market Kichijōji"
-        },
-        {
-            "title": "Ohi Racecourse Flea Market",
-            "description": "One of the biggest flea markets in Tokyo, there's almost nothing you won't be able to find amongst the rows of stalls and tarps. Feel free to haggle while you hunt, it's all part of the appeal …",
-            "date": "Nov 28\n\t\t\t\t\t~\n\t\t\t\t\tNov 29",
-            "link": "https:\/\/tokyocheapo.com\/events\/events\/ohi-racecourse-flea-market\/",
-            "raw_text": "Nov 28 ~ Nov 29 Ohi Racecourse Flea Market One of the biggest flea markets in Tokyo, there's almost nothing you won't be able to find amongst the rows of stalls and tarps. Feel free to haggle while you hunt, it's all part of the appeal … Read more 8:45am – 2:15pm Free Market Oimachi Ōmori"
-        },
-        {
-            "title": "Hanazono Shrine Antique Market",
-            "description": "Blue skies are the perfect time to visit this small antique fair. Enjoy some casual browsing without the pressure and noise of the larger markets.",
-            "date": "Sun, Nov\n\t\t\t\t29",
-            "link": "https:\/\/tokyocheapo.com\/events\/events\/hanazono-antique-market\/",
-            "raw_text": "Sun, Nov 29 Hanazono Shrine Antique Market Blue skies are the perfect time to visit this small antique fair. Enjoy some casual browsing without the pressure and noise of the larger markets. Read more 7:00am – 4:00pm Free Market Shinjuku"
-        },
-        {
-            "title": "Ikebukuro Egg Festival 2026",
-            "description": "A celebration of raw eggs on rice, this unique festival is a simple ode to the much-loved dish of tamago kake gohan and offers an all-you-can-eat eggsperience with eggs from across the country!",
-            "date": "Nov 27\n\t\t\t\t\t~\n\t\t\t\t\tNov 29",
-            "link": "https:\/\/tokyocheapo.com\/events\/events\/ikebukuro-egg-festival\/",
-            "raw_text": "Nov 27 ~ Nov 29 Ikebukuro Egg Festival 2026 A celebration of raw eggs on rice, this unique festival is a simple ode to the much-loved dish of tamago kake gohan and offers an all-you-can-eat eggsperience with eggs from across the country! Read more ¥1,500 (advance sales) Food Ikebukuro"
+            "title": "KIWL 2026: Charity Run\/Walk Challenge",
+            "description": "Aim to cover a marathon distance of at least 42km through October for charity.",
+            "date": "Oct 1\n\t\t\t\t\t~\n\t\t\t\t\tNov 30",
+            "link": "https:\/\/tokyocheapo.com\/events\/events\/kiwl-gogo\/",
+            "raw_text": "Oct 1 ~ Nov 30 KIWL 2026: Charity Run\/Walk Challenge Aim to cover a marathon distance of at least 42km through October for charity. Read more ¥2,700 – ¥5,500 Charity Fundraiser Sport Futakotamagawa"
         },
         {
             "title": "Nagatoro Autumn Leaves Festival",
@@ -162,13 +43,132 @@
             "raw_text": "Nov 1 ~ Nov 30 Nagatoro Autumn Leaves Festival A secluded spot to see some of the most vibrant autumn leaves in Japan. Read more Free Festival Chichibu"
         },
         {
-            "title": "KIWL 2026: Charity Run\/Walk Challenge",
-            "description": "Aim to cover a marathon distance of at least 42km through October for charity.",
-            "date": "Oct 1\n\t\t\t\t\t~\n\t\t\t\t\tNov 30",
-            "link": "https:\/\/tokyocheapo.com\/events\/events\/kiwl-gogo\/",
-            "raw_text": "Oct 1 ~ Nov 30 KIWL 2026: Charity Run\/Walk Challenge Aim to cover a marathon distance of at least 42km through October for charity. Read more ¥2,700 – ¥5,500 Charity Fundraiser Sport Futakotamagawa"
+            "title": "Machida Tenmangu Antique Fair",
+            "description": "With over 120 stalls full of antique items of all shapes and sizes, it's no wonder this market is a lively spot on the first of the month. Pop by and enjoy digging for some hidden treasure.",
+            "date": "Tue, Dec\n\t\t\t\t01",
+            "link": "https:\/\/tokyocheapo.com\/events\/events\/machida-tenmangu-antique-fair\/",
+            "raw_text": "Tue, Dec 01 Machida Tenmangu Antique Fair With over 120 stalls full of antique items of all shapes and sizes, it's no wonder this market is a lively spot on the first of the month. Pop by and enjoy digging for some hidden treasure. Read more 7:00am – 3:00pm Free Market Machida"
+        },
+        {
+            "title": "Khalid: It’s Always Summer Somewhere Tour 2026",
+            "description": "This is Khalid's first Tokyo performance in 8 years.",
+            "date": "Thu, Dec\n\t\t\t\t03",
+            "link": "https:\/\/tokyocheapo.com\/events\/events\/khalid-its-always-summer-somewhere-tour\/",
+            "raw_text": "Thu, Dec 03 Khalid: It’s Always Summer Somewhere Tour 2026 This is Khalid's first Tokyo performance in 8 years. Read more 7:00pm ¥9,800 – ¥42,800 Music Odaiba"
+        },
+        {
+            "title": "Chichibu Night Festival",
+            "description": "Head out to Chichibu for one of Japan's biggest float festivals.",
+            "date": "Dec 2\n\t\t\t\t\t~\n\t\t\t\t\tDec 3",
+            "link": "https:\/\/tokyocheapo.com\/events\/events\/chichibu-yomatsuri\/",
+            "raw_text": "Dec 2 ~ Dec 3 Chichibu Night Festival Head out to Chichibu for one of Japan's biggest float festivals. Read more 5:00pm – 10:00pm Free Festival Fireworks Chichibu"
+        },
+        {
+            "title": "Go Global Hub 2026: Pre-Matching Session",
+            "description": "Free themed matchmaking in Shibuya for founders, investors and companies looking for partners.",
+            "date": "Thu, Dec\n\t\t\t\t03",
+            "link": "https:\/\/tokyocheapo.com\/events\/events\/go-global-hub-2026-pre-matching-session\/",
+            "raw_text": "Thu, Dec 03 Go Global Hub 2026: Pre-Matching Session Free themed matchmaking in Shibuya for founders, investors and companies looking for partners. Read more 6:00pm – 9:30pm Free Living Talk Tech Shibuya"
+        },
+        {
+            "title": "Shimokitazawa Flea Market",
+            "description": "Find your next dream flea market treasure at this trendy market in Shimokitazawa.",
+            "date": "Thu, Dec\n\t\t\t\t03",
+            "link": "https:\/\/tokyocheapo.com\/events\/events\/shimokitazawa-flea-market\/20261203\/",
+            "raw_text": "Thu, Dec 03 Shimokitazawa Flea Market Find your next dream flea market treasure at this trendy market in Shimokitazawa. Read more 12:00pm – 5:00pm Free Market Shimokitazawa"
+        },
+        {
+            "title": "Markets at Nezu Shrine",
+            "description": "Pop down to Nezu Shrine for these shrine markets, taking place roughly twice a month.",
+            "date": "Sat, Dec\n\t\t\t\t05",
+            "link": "https:\/\/tokyocheapo.com\/events\/events\/nezu-shrine-markets\/",
+            "raw_text": "Sat, Dec 05 Markets at Nezu Shrine Pop down to Nezu Shrine for these shrine markets, taking place roughly twice a month. Read more Free Market Nezu"
+        },
+        {
+            "title": "RE:3 Market: Book and Coffee Festival in Kōenji",
+            "description": "Coffee, books and a street flea market take over the grounds of Myōhō-ji Temple in Suginami for a day each December. What to expect Eight coffee shops and bookstores from around Tokyo set up …",
+            "date": "Sat, Dec\n\t\t\t\t05",
+            "link": "https:\/\/tokyocheapo.com\/events\/events\/re3-market\/",
+            "raw_text": "Sat, Dec 05 RE:3 Market: Book and Coffee Festival in Kōenji Coffee, books and a street flea market take over the grounds of Myōhō-ji Temple in Suginami for a day each December. What to expect Eight coffee shops and bookstores from around Tokyo set up … Read more 10:00am – 4:00pm Free Festival Literature Market Koenji"
+        },
+        {
+            "title": "Weekend Comedy at TCB",
+            "description": "Tokyo Comedy Bar offers some of the best chuckles in Tokyo.",
+            "date": "Sat, Dec\n\t\t\t\t05",
+            "link": "https:\/\/tokyocheapo.com\/events\/events\/weekend-comedy-tcb\/20261205\/",
+            "raw_text": "Sat, Dec 05 Weekend Comedy at TCB ★ Staff recommendation Tokyo Comedy Bar offers some of the best chuckles in Tokyo. Read more 7:30pm – 10:00pm ¥3,000 (advance sales) Comedy Shibuya"
+        },
+        {
+            "title": "Tokyo River Clean-Up",
+            "description": "Enjoy some small talk and the feeling of warmth for doing your part to keep Tokyo's rivers clean and beautiful.",
+            "date": "Sat, Dec\n\t\t\t\t05",
+            "link": "https:\/\/tokyocheapo.com\/events\/events\/tokyo-river-clean\/20261205\/",
+            "raw_text": "Sat, Dec 05 Tokyo River Clean-Up Enjoy some small talk and the feeling of warmth for doing your part to keep Tokyo's rivers clean and beautiful. Read more Free Volunteering Edogawa"
+        },
+        {
+            "title": "Zen Night Tokyo",
+            "description": "Tokyo National Museum opens its garden gates after hours for an autumn-inspired, Zen light-up.",
+            "date": "Oct 14\n\t\t\t\t\t~\n\t\t\t\t\tDec 6",
+            "link": "https:\/\/tokyocheapo.com\/events\/events\/zen-night-tokyo\/",
+            "raw_text": "Oct 14 ~ Dec 6 Zen Night Tokyo Tokyo National Museum opens its garden gates after hours for an autumn-inspired, Zen light-up. Read more ¥4,200 (advance sales) Illumination Music Nature Ueno"
+        },
+        {
+            "title": "Zen Night Kamakura",
+            "description": "Brain-altering music and a quiet Zen temple at night in autumn-leaf season.",
+            "date": "Oct 29\n\t\t\t\t\t~\n\t\t\t\t\tDec 6",
+            "link": "https:\/\/tokyocheapo.com\/events\/events\/zen-night-kamakura\/",
+            "raw_text": "Oct 29 ~ Dec 6 Zen Night Kamakura Brain-altering music and a quiet Zen temple at night in autumn-leaf season. Read more 5:00pm – 8:00pm ¥1,200 – ¥3,900 Illumination Music Nature Tech Kamakura"
+        },
+        {
+            "title": "Masayume: The Giant Face Returns to the Sky Over Yoyogi Park",
+            "description": "A stranger's giant face, floating over the park. Free, no booking.",
+            "date": "Dec 5\n\t\t\t\t\t~\n\t\t\t\t\tDec 6",
+            "link": "https:\/\/tokyocheapo.com\/events\/events\/giant-face-yoyogi-park\/",
+            "raw_text": "Dec 5 ~ Dec 6 Masayume: The Giant Face Returns to the Sky Over Yoyogi Park A stranger's giant face, floating over the park. Free, no booking. Read more 5:30am – 11:00am Free Festival Harajuku"
+        },
+        {
+            "title": "Much Ado About Nothing by Sheepdog Theatre",
+            "description": "Performed in English with Japanese subtitles at Theatre BonBon.",
+            "date": "Nov 27\n\t\t\t\t\t~\n\t\t\t\t\tDec 6",
+            "link": "https:\/\/tokyocheapo.com\/events\/events\/much-ado-about-nothing-by-sheepdog-theatre\/",
+            "raw_text": "Nov 27 ~ Dec 6 Much Ado About Nothing by Sheepdog Theatre Performed in English with Japanese subtitles at Theatre BonBon. Read more Theater Nakano"
+        },
+        {
+            "title": "Tokyo Nakano Show",
+            "description": "Nakano Station is getting a new west gate (and finally an elevator), and the neighborhood is celebrating with a street festival: stages, workshops, and food stalls all around the station. What …",
+            "date": "Sun, Dec\n\t\t\t\t06",
+            "link": "https:\/\/tokyocheapo.com\/events\/events\/tokyo-nakano-show\/",
+            "raw_text": "Sun, Dec 06 Tokyo Nakano Show Nakano Station is getting a new west gate (and finally an elevator), and the neighborhood is celebrating with a street festival: stages, workshops, and food stalls all around the station. What … Read more 11:00am – 5:00pm Free Festival Workshop Nakano"
+        },
+        {
+            "title": "Tokyo Streets X – 7",
+            "description": "Tokyo Streets will be expanding their vision to include more artistic mediums in this latest showcase.",
+            "date": "Dec 1\n\t\t\t\t\t~\n\t\t\t\t\tDec 6",
+            "link": "https:\/\/tokyocheapo.com\/events\/events\/tokyo-streets-x-exhibition\/",
+            "raw_text": "Dec 1 ~ Dec 6 Tokyo Streets X – 7 Tokyo Streets will be expanding their vision to include more artistic mediums in this latest showcase. Read more Free Art Music Party Shinjuku"
+        },
+        {
+            "title": "Tokyo Art Tank Vol. 18: The Winter Exhibition",
+            "description": "A free week of independent art, workshops, and live music at Gallery Conceal Shibuya.",
+            "date": "Nov 30\n\t\t\t\t\t~\n\t\t\t\t\tDec 6",
+            "link": "https:\/\/tokyocheapo.com\/events\/events\/tokyo-art-tank-the-winter-exhibition\/",
+            "raw_text": "Nov 30 ~ Dec 6 Tokyo Art Tank Vol. 18: The Winter Exhibition A free week of independent art, workshops, and live music at Gallery Conceal Shibuya. Read more Free Art Festival Film Music Shibuya"
+        },
+        {
+            "title": "YOASOBI at Tokyo Dome: 2026 Asia Tour",
+            "description": "Two nights, one flat price, and a lottery standing between you and a seat.",
+            "date": "Dec 5\n\t\t\t\t\t~\n\t\t\t\t\tDec 6",
+            "link": "https:\/\/tokyocheapo.com\/events\/events\/yoasobi-at-tokyo-dome-2026-asia-tour\/",
+            "raw_text": "Dec 5 ~ Dec 6 YOASOBI at Tokyo Dome: 2026 Asia Tour Two nights, one flat price, and a lottery standing between you and a seat. Read more ¥14,000 (advance sales) Music Suidobashi"
+        },
+        {
+            "title": "Belgian Beer Weekend Shinjuku 2026",
+            "description": "Belgian Beer Weekend gives you the chance to sample some of the best Belgian beer in the game.",
+            "date": "Dec 2\n\t\t\t\t\t~\n\t\t\t\t\tDec 6",
+            "link": "https:\/\/tokyocheapo.com\/events\/events\/belgian-beer-weekend-shinjuku\/",
+            "raw_text": "Dec 2 ~ Dec 6 Belgian Beer Weekend Shinjuku 2026 Belgian Beer Weekend gives you the chance to sample some of the best Belgian beer in the game. Read more ¥2,700 – ¥3,990 Beer Shinjuku"
         }
     ],
     "count": 24,
-    "generated_at": "2026-11-29T13:50:23+00:00"
+    "generated_at": "2026-11-30T16:17:09+00:00"
 }
