@@ -10,16 +10,16 @@
         {
             "title": "Ginza Sumo Show with Dinner",
             "description": "Experience sumo culture and Japanese cuisine in Ginza.",
-            "date": "Nov 18\n\t\t\t\t\t~\n\t\t\t\t\tDec 2",
+            "date": "Dec 1\n\t\t\t\t\t~\n\t\t\t\t\tDec 16",
             "link": "https:\/\/tokyocheapo.com\/events\/events\/ginza-sumo-show-with-dinner\/",
-            "raw_text": "Nov 18 ~ Dec 2 Featured Ginza Sumo Show with Dinner Experience sumo culture and Japanese cuisine in Ginza. Read more 5:00pm – 7:00pm ¥19,000 – ¥23,000 Food Show Sport Ginza"
+            "raw_text": "Dec 1 ~ Dec 16 Featured Ginza Sumo Show with Dinner Experience sumo culture and Japanese cuisine in Ginza. Read more 5:00pm – 7:00pm ¥19,000 – ¥23,000 Food Show Sport Ginza"
         },
         {
             "title": "Candlelight Concert: The Lord of the Rings",
             "description": "Howard Shore's Lord of the Rings music by candlelight in Ginza on Christmas Day.",
             "date": "Fri, Dec\n\t\t\t\t25",
             "link": "https:\/\/tokyocheapo.com\/events\/events\/candlelight-concert-the-lord-of-the-rings\/",
-            "raw_text": "Fri, Dec 25 Featured Candlelight Concert: The Lord of the Rings Howard Shore's Lord of the Rings music by candlelight in Ginza on Christmas Day. Read more 5:00pm – 6:00pm ¥4,150 – ¥7,800 Music Ginza"
+            "raw_text": "Fri, Dec 25 Featured Candlelight Concert: The Lord of the Rings Howard Shore's Lord of the Rings music by candlelight in Ginza on Christmas Day. Read more 5:00pm – 6:00pm ¥4,800 – ¥9,350 Music Ginza"
         },
         {
             "title": "Tim Burton’s Labyrinth",
@@ -27,27 +27,6 @@
             "date": "Nov 25\n\t\t\t\t\t~\n\t\t\t\t\tFeb 21 2027",
             "link": "https:\/\/tokyocheapo.com\/events\/events\/tim-burtons-labyrinth\/",
             "raw_text": "Nov 25 ~ Feb 21 2027 Featured Tim Burton’s Labyrinth The weird and wonderful worlds of Edward Scissorhands, Beetlejuice, and The Nightmare Before Christmas are heading to Toyosu this winter. Tim Burton’s Labyrinth, the immersive exhibition … Read more ¥2,200 – ¥10,000 Art Toyosu"
-        },
-        {
-            "title": "KIWL 2026: Charity Run\/Walk Challenge",
-            "description": "Aim to cover a marathon distance of at least 42km through October for charity.",
-            "date": "Oct 1\n\t\t\t\t\t~\n\t\t\t\t\tNov 30",
-            "link": "https:\/\/tokyocheapo.com\/events\/events\/kiwl-gogo\/",
-            "raw_text": "Oct 1 ~ Nov 30 KIWL 2026: Charity Run\/Walk Challenge Aim to cover a marathon distance of at least 42km through October for charity. Read more ¥2,700 – ¥5,500 Charity Fundraiser Sport Futakotamagawa"
-        },
-        {
-            "title": "Nagatoro Autumn Leaves Festival",
-            "description": "A secluded spot to see some of the most vibrant autumn leaves in Japan.",
-            "date": "Nov 1\n\t\t\t\t\t~\n\t\t\t\t\tNov 30",
-            "link": "https:\/\/tokyocheapo.com\/events\/events\/nagatoro-autumn-leaves-festival\/",
-            "raw_text": "Nov 1 ~ Nov 30 Nagatoro Autumn Leaves Festival A secluded spot to see some of the most vibrant autumn leaves in Japan. Read more Free Festival Chichibu"
-        },
-        {
-            "title": "Machida Tenmangu Antique Fair",
-            "description": "With over 120 stalls full of antique items of all shapes and sizes, it's no wonder this market is a lively spot on the first of the month. Pop by and enjoy digging for some hidden treasure.",
-            "date": "Tue, Dec\n\t\t\t\t01",
-            "link": "https:\/\/tokyocheapo.com\/events\/events\/machida-tenmangu-antique-fair\/",
-            "raw_text": "Tue, Dec 01 Machida Tenmangu Antique Fair With over 120 stalls full of antique items of all shapes and sizes, it's no wonder this market is a lively spot on the first of the month. Pop by and enjoy digging for some hidden treasure. Read more 7:00am – 3:00pm Free Market Machida"
         },
         {
             "title": "Khalid: It’s Always Summer Somewhere Tour 2026",
@@ -167,8 +146,29 @@
             "date": "Dec 2\n\t\t\t\t\t~\n\t\t\t\t\tDec 6",
             "link": "https:\/\/tokyocheapo.com\/events\/events\/belgian-beer-weekend-shinjuku\/",
             "raw_text": "Dec 2 ~ Dec 6 Belgian Beer Weekend Shinjuku 2026 Belgian Beer Weekend gives you the chance to sample some of the best Belgian beer in the game. Read more ¥2,700 – ¥3,990 Beer Shinjuku"
+        },
+        {
+            "title": "Oji Tori-no-Ichi Fair",
+            "description": "Explore one of Tokyo's best kept secrets at this historic festival for fortune and prosperity.",
+            "date": "Sun, Dec\n\t\t\t\t06",
+            "link": "https:\/\/tokyocheapo.com\/events\/events\/oji-tori-no-ichi-fair\/",
+            "raw_text": "Sun, Dec 06 Oji Tori-no-Ichi Fair Explore one of Tokyo's best kept secrets at this historic festival for fortune and prosperity. Read more 10:00am – 9:00pm Free Festival Ōji"
+        },
+        {
+            "title": "Heiwajima Antiques Fair",
+            "description": "Heiwajima Antiques Festival is the place for serious antique lovers.",
+            "date": "Dec 5\n\t\t\t\t\t~\n\t\t\t\t\tDec 6",
+            "link": "https:\/\/tokyocheapo.com\/events\/events\/heiwajima-antiques-fair\/",
+            "raw_text": "Dec 5 ~ Dec 6 Heiwajima Antiques Fair Heiwajima Antiques Festival is the place for serious antique lovers. Read more 10:00am – 5:00pm Free Market Heiwajima"
+        },
+        {
+            "title": "Mottainai Flea Market",
+            "description": "This is the flea market to shop-til-you-drop — find second hand clothes, DVDs, books, anything you can think of.",
+            "date": "Sun, Dec\n\t\t\t\t06",
+            "link": "https:\/\/tokyocheapo.com\/events\/events\/mottainai-flea-market\/",
+            "raw_text": "Sun, Dec 06 Mottainai Flea Market This is the flea market to shop-til-you-drop — find second hand clothes, DVDs, books, anything you can think of. Read more 10:00am – 4:00pm Free Market Gotanda Ikebukuro Kichijōji"
         }
     ],
     "count": 24,
-    "generated_at": "2026-11-30T16:17:09+00:00"
+    "generated_at": "2026-12-01T23:15:53+00:00"
 }
