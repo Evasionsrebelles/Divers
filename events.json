@@ -15,6 +15,13 @@
             "raw_text": "Dec 1 ~ Dec 16 Featured Ginza Sumo Show with Dinner Experience sumo culture and Japanese cuisine in Ginza. Read more 5:00pm – 7:00pm ¥19,000 – ¥23,000 Food Show Sport Ginza"
         },
         {
+            "title": "Mihakashi: A Ballet of Prayer",
+            "description": "Mihakashi, a two-act ballet based on Japanese mythology, at Nihonbashi Theatre on December 18, 2026.",
+            "date": "Fri, Dec\n\t\t\t\t18",
+            "link": "https:\/\/tokyocheapo.com\/events\/events\/mihakashi-a-ballet-of-prayer\/",
+            "raw_text": "Fri, Dec 18 Featured Mihakashi: A Ballet of Prayer Mihakashi, a two-act ballet based on Japanese mythology, at Nihonbashi Theatre on December 18, 2026. Read more 2:00pm – 5:00pm ¥16,000 – ¥40,000 Dance Theater Nihonbashi"
+        },
+        {
             "title": "Candlelight Concert: The Lord of the Rings",
             "description": "Howard Shore's Lord of the Rings music by candlelight in Ginza on Christmas Day.",
             "date": "Fri, Dec\n\t\t\t\t25",
@@ -27,20 +34,6 @@
             "date": "Nov 25\n\t\t\t\t\t~\n\t\t\t\t\tMar 21 2027",
             "link": "https:\/\/tokyocheapo.com\/events\/events\/tim-burtons-labyrinth\/",
             "raw_text": "Nov 25 ~ Mar 21 2027 Featured Tim Burton’s Labyrinth The weird and wonderful worlds of Edward Scissorhands, Beetlejuice, and The Nightmare Before Christmas have landed in Toyosu for the winter. Tim Burton’s Labyrinth, the immersive … Read more ¥2,200 – ¥10,000 Art Toyosu"
-        },
-        {
-            "title": "D.League: Japan’s Pro Dance League Live at Toyota Arena Tokyo",
-            "description": "Catch Japan's pro dance crews battling it out live, with five matches and venue-only halftime shows in one night at Toyota Arena Tokyo.",
-            "date": "Dec 10\n\t\t\t\t\t~\n\t\t\t\t\tDec 11",
-            "link": "https:\/\/tokyocheapo.com\/events\/events\/d-league-toyota-arena-tokyo-december\/",
-            "raw_text": "Dec 10 ~ Dec 11 D.League: Japan’s Pro Dance League Live at Toyota Arena Tokyo Catch Japan's pro dance crews battling it out live, with five matches and venue-only halftime shows in one night at Toyota Arena Tokyo. Read more 6:30pm – 9:15pm ¥8,800 (advance sales) Dance Show Aomi Odaiba"
-        },
-        {
-            "title": "Nerd Nite Tokyo #84: I Can Haz Inspiration?",
-            "description": "Nerd Nite returns to let you think while you drink.",
-            "date": "Fri, Dec\n\t\t\t\t11",
-            "link": "https:\/\/tokyocheapo.com\/events\/events\/nerdnitetokyo\/",
-            "raw_text": "Fri, Dec 11 Nerd Nite Tokyo #84: I Can Haz Inspiration? Nerd Nite returns to let you think while you drink. Read more 7:00pm – 10:30pm ¥1,500 (advance sales) Living Talk Tech Okubo"
         },
         {
             "title": "Responsible Marché: Xmas Edition",
@@ -167,8 +160,15 @@
             "date": "Sun, Dec\n\t\t\t\t13",
             "link": "https:\/\/tokyocheapo.com\/events\/events\/tokyo-romantic-flea-market\/",
             "raw_text": "Sun, Dec 13 Tokyo Romantic Flea Market Enjoy a sweet stroll around this antique Tokyo Flea Market. Read more 10:00am – 4:00pm Free Market Ariake Oshiage Shibuya"
+        },
+        {
+            "title": "UNU Farmers Market",
+            "description": "Pick up fresh veg and much, much more.",
+            "date": "Dec 12\n\t\t\t\t\t~\n\t\t\t\t\tDec 13",
+            "link": "https:\/\/tokyocheapo.com\/events\/events\/unu-farmers-market\/",
+            "raw_text": "Dec 12 ~ Dec 13 UNU Farmers Market Pick up fresh veg and much, much more. Read more 10:00am – 4:00pm Free Market Shibuya"
         }
     ],
     "count": 24,
-    "generated_at": "2026-12-10T20:21:39+00:00"
+    "generated_at": "2026-12-11T21:31:32+00:00"
 }
