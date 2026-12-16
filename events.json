@@ -1,13 +1,6 @@
 {
     "events": [
         {
-            "title": "Ginza Sumo Show with Dinner",
-            "description": "Experience sumo culture and Japanese cuisine in Ginza.",
-            "date": "Dec 1\n\t\t\t\t\t~\n\t\t\t\t\tDec 16",
-            "link": "https:\/\/tokyocheapo.com\/events\/events\/ginza-sumo-show-with-dinner\/",
-            "raw_text": "Dec 1 ~ Dec 16 Featured Ginza Sumo Show with Dinner Experience sumo culture and Japanese cuisine in Ginza. Read more 5:00pm – 7:00pm ¥19,000 – ¥23,000 Food Show Sport Ginza"
-        },
-        {
             "title": "Mihakashi: A Ballet of Prayer",
             "description": "Mihakashi, a two-act ballet based on Japanese mythology, at Nihonbashi Theatre on December 18, 2026.",
             "date": "Fri, Dec\n\t\t\t\t18",
@@ -20,6 +13,20 @@
             "date": "Fri, Dec\n\t\t\t\t25",
             "link": "https:\/\/tokyocheapo.com\/events\/events\/candlelight-concert-the-lord-of-the-rings\/",
             "raw_text": "Fri, Dec 25 Featured Candlelight Concert: The Lord of the Rings Howard Shore's Lord of the Rings music by candlelight in Ginza on Christmas Day. Read more 5:00pm – 6:00pm ¥4,800 – ¥9,350 Music Ginza"
+        },
+        {
+            "title": "Ginza Sumo Show with Dinner",
+            "description": "Experience sumo culture and Japanese cuisine in Ginza.",
+            "date": "Dec 16\n\t\t\t\t\t~\n\t\t\t\t\tJan 6 2027",
+            "link": "https:\/\/tokyocheapo.com\/events\/events\/ginza-sumo-show-with-dinner\/",
+            "raw_text": "Dec 16 ~ Jan 6 2027 Featured Ginza Sumo Show with Dinner Experience sumo culture and Japanese cuisine in Ginza. Read more 5:00pm – 7:00pm ¥19,000 – ¥23,000 Food Show Sport Ginza"
+        },
+        {
+            "title": "Shibuya Anime Music Night: Live Band + Glow Stick Dance (Wotagei)",
+            "description": "Anime songs played live by a real band in a Shibuya basement.",
+            "date": "Jan 12\n\t\t\t\t\t~\n\t\t\t\t\tJan 27",
+            "link": "https:\/\/tokyocheapo.com\/events\/events\/shibuya-anime-music-night-live-band-glow-stick-dance-wotagei-january-2027\/",
+            "raw_text": "Jan 12 ~ Jan 27 Featured Shibuya Anime Music Night: Live Band + Glow Stick Dance (Wotagei) Anime songs played live by a real band in a Shibuya basement. Read more 7:00pm – 8:30pm ¥2,600 (advance sales)¥3,100 (at the door) Anime Dance Music Shibuya"
         },
         {
             "title": "Tim Burton’s Labyrinth",
@@ -160,15 +167,8 @@
             "date": "Sun, Dec\n\t\t\t\t20",
             "link": "https:\/\/tokyocheapo.com\/events\/events\/komazawa-olympic-park-flea-market\/",
             "raw_text": "Sun, Dec 20 Komazawa Olympic Park Flea Market This flea market features 300 stalls selling secondhand goods. Read more 9:00am – 3:00pm Free Market Komazawa"
-        },
-        {
-            "title": "Tennoz Harbor Market",
-            "description": "If you’re after something low-key but creative, this one’s an easy addition to your calendar.",
-            "date": "Dec 19\n\t\t\t\t\t~\n\t\t\t\t\tDec 20",
-            "link": "https:\/\/tokyocheapo.com\/events\/events\/tennoz-harbor-market\/",
-            "raw_text": "Dec 19 ~ Dec 20 Tennoz Harbor Market If you’re after something low-key but creative, this one’s an easy addition to your calendar. Read more 11:00am – 4:00pm Free Market Odaiba"
         }
     ],
     "count": 24,
-    "generated_at": "2026-12-16T00:48:22+00:00"
+    "generated_at": "2026-12-16T15:40:42+00:00"
 }
