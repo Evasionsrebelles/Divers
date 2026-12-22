@@ -36,13 +36,6 @@
             "raw_text": "Nov 25 ~ Mar 21 2027 Featured Tim Burton’s Labyrinth The weird and wonderful worlds of Edward Scissorhands, Beetlejuice, and The Nightmare Before Christmas have landed in Toyosu for the winter. Tim Burton’s Labyrinth, the immersive … Read more ¥2,200 – ¥10,000 Art Toyosu"
         },
         {
-            "title": "End of Year Festival at Nishiarai Daishi Temple",
-            "description": "Visit Nisharai Daishi Temple's end of year festival to buy lucky charms and festival food.",
-            "date": "Mon, Dec\n\t\t\t\t21",
-            "link": "https:\/\/tokyocheapo.com\/events\/events\/nishiarai-daishi-temple-end-year-festival\/",
-            "raw_text": "Mon, Dec 21 End of Year Festival at Nishiarai Daishi Temple Visit Nisharai Daishi Temple's end of year festival to buy lucky charms and festival food. Read more 9:00am – 8:00pm Free Market Nishiarai"
-        },
-        {
             "title": "Winter Solstice Festival",
             "description": "Protect yourself from the cold of winter at the Winter Solstice Festival.",
             "date": "Tue, Dec\n\t\t\t\t22",
@@ -64,6 +57,13 @@
             "raw_text": "Wed, Dec 23 Candlelight: Christmas Pop Hits A string quartet warm your winter night with classic Christmas pop. Read more 7:00pm – 8:05pm ¥4,700 – ¥8,950 Music Shinagawa"
         },
         {
+            "title": "Yokohama Night Flowers",
+            "description": "Wander the seafront at Yokohama and settle in for the evening fireworks display.",
+            "date": "Thu, Dec\n\t\t\t\t24",
+            "link": "https:\/\/tokyocheapo.com\/events\/events\/yokohama-sparkling-twilight\/",
+            "raw_text": "Thu, Dec 24 Yokohama Night Flowers Wander the seafront at Yokohama and settle in for the evening fireworks display. Read more Free Fireworks Yokohama"
+        },
+        {
             "title": "Resident Evil (Biohazard) 30th Anniversary Exhibition",
             "description": "Life-size Wesker and Leon, plus a seated figure of the 290 cm Lady Dimitrescu.",
             "date": "Oct 30\n\t\t\t\t\t~\n\t\t\t\t\tDec 24",
@@ -76,20 +76,6 @@
             "date": "Nov 25\n\t\t\t\t\t~\n\t\t\t\t\tDec 24",
             "link": "https:\/\/tokyocheapo.com\/events\/events\/teamlab-hamarikyu-gardens\/",
             "raw_text": "Nov 25 ~ Dec 24 teamLab at Hamarikyū Gardens For a limited time, international art collective teamLab is lighting up one of Tokyo's oldest gardens after dark. Read more 6:00pm – 9:15pm ¥2,500 (advance sales) Art Illumination Shiodome"
-        },
-        {
-            "title": "Yokohama Night Flowers",
-            "description": "Wander the seafront at Yokohama and settle in for the evening fireworks display.",
-            "date": "Thu, Dec\n\t\t\t\t24",
-            "link": "https:\/\/tokyocheapo.com\/events\/events\/yokohama-sparkling-twilight\/",
-            "raw_text": "Thu, Dec 24 Yokohama Night Flowers Wander the seafront at Yokohama and settle in for the evening fireworks display. Read more Free Fireworks Yokohama"
-        },
-        {
-            "title": "Yokohama Red Brick Warehouse Christmas Market",
-            "description": "Wander through the whimsical stalls selling traditional Christmas snacks and treats while wrapped up warm.",
-            "date": "Nov 20\n\t\t\t\t\t~\n\t\t\t\t\tDec 25",
-            "link": "https:\/\/tokyocheapo.com\/events\/events\/red-brick-warehouse-christmas-market\/",
-            "raw_text": "Nov 20 ~ Dec 25 Yokohama Red Brick Warehouse Christmas Market Wander through the whimsical stalls selling traditional Christmas snacks and treats while wrapped up warm. Read more 11:00am – 10:00pm ¥500 – ¥1,000 Market Minatomirai"
         },
         {
             "title": "Chiikawa Christmas Market",
@@ -141,34 +127,48 @@
             "raw_text": "Dec 2 ~ Dec 25 Garlic Christmas at Okubo Park It’s objectively true that everyone loves garlic and everyone loves Christmas. So when you put the two together, it’s going to be delicious. What to expect It’s not huge, but … Read more 11:00am – 9:00pm Free Festival Food Okubo"
         },
         {
-            "title": "Tokyo Skytree Dream Christmas 2026",
-            "description": "Snack on yuletide treats at the base of what might be Japan's biggest Christmas tree.",
+            "title": "Shibuya Scramble Christmas",
+            "description": "Who knew Shibuya could shine brighter?",
             "date": "Nov 5\n\t\t\t\t\t~\n\t\t\t\t\tDec 25",
-            "link": "https:\/\/tokyocheapo.com\/events\/events\/tokyo-sky-tree-dream-christmas\/",
-            "raw_text": "Nov 5 ~ Dec 25 Tokyo Skytree Dream Christmas 2026 Snack on yuletide treats at the base of what might be Japan's biggest Christmas tree. Read more 5:30pm – 10:00pm Free Illumination Oshiage"
+            "link": "https:\/\/tokyocheapo.com\/events\/events\/shibuya-scramble-christmas\/",
+            "raw_text": "Nov 5 ~ Dec 25 Shibuya Scramble Christmas Who knew Shibuya could shine brighter? Read more ¥1,200 – ¥3,700 Shibuya"
         },
         {
-            "title": "Tokyo Christmas Market 2026",
-            "description": "Wander through the crowds with delicious German snacks and drinks, while live music and illuminations really embrace the Yule spirit.",
-            "date": "Nov 20\n\t\t\t\t\t~\n\t\t\t\t\tDec 25",
-            "link": "https:\/\/tokyocheapo.com\/events\/events\/tokyo-christmas-market\/",
-            "raw_text": "Nov 20 ~ Dec 25 Tokyo Christmas Market 2026 Wander through the crowds with delicious German snacks and drinks, while live music and illuminations really embrace the Yule spirit. Read more ¥1,000 – ¥2,000 Market Shibakoen Toyosu"
+            "title": "Marunouchi Street Park Christmas Market",
+            "description": "Have a cozy Christmas in Marunouchi.",
+            "date": "Nov 12\n\t\t\t\t\t~\n\t\t\t\t\tDec 25",
+            "link": "https:\/\/tokyocheapo.com\/events\/events\/marunouchi-christmas-market\/",
+            "raw_text": "Nov 12 ~ Dec 25 Marunouchi Street Park Christmas Market Have a cozy Christmas in Marunouchi. Read more 11:00am – 10:00pm Free Festival Market Marunouchi Yurakucho"
         },
         {
-            "title": "Roppongi Hills Christmas Market",
-            "description": "Throngs of people descend on this beautifully illuminated Christmas market. Enjoy a bite of stollen or some mulled wine while searching through stalls of traditionally made gifts and decorations.",
-            "date": "Nov 21\n\t\t\t\t\t~\n\t\t\t\t\tDec 25",
-            "link": "https:\/\/tokyocheapo.com\/events\/events\/roppongi-hills-christmas-market\/",
-            "raw_text": "Nov 21 ~ Dec 25 Roppongi Hills Christmas Market Throngs of people descend on this beautifully illuminated Christmas market. Enjoy a bite of stollen or some mulled wine while searching through stalls of traditionally made gifts and decorations. Read more 11:00am – 9:00pm Free Market Roppongi"
+            "title": "Omohara Christmas Illuminations",
+            "description": "Tokyu Plaza Omotesandō's rooftop forest goes green for Christmas.",
+            "date": "Dec 16\n\t\t\t\t\t~\n\t\t\t\t\tDec 25",
+            "link": "https:\/\/tokyocheapo.com\/events\/events\/omohara-christmas-illuminations\/",
+            "raw_text": "Dec 16 ~ Dec 25 Omohara Christmas Illuminations Tokyu Plaza Omotesandō's rooftop forest goes green for Christmas. Read more 5:30pm – 10:30pm Free Illumination Harajuku"
         },
         {
-            "title": "Azabudai Hills Christmas Market 2026",
-            "description": "This is one of the newer Christmas markets in Tokyo. And it's free.",
-            "date": "Nov 21\n\t\t\t\t\t~\n\t\t\t\t\tDec 25",
-            "link": "https:\/\/tokyocheapo.com\/events\/events\/azabudai-hills-christmas-market\/",
-            "raw_text": "Nov 21 ~ Dec 25 Azabudai Hills Christmas Market 2026 This is one of the newer Christmas markets in Tokyo. And it's free. Read more 11:00am – 9:00pm Free Illumination Market Azabudai"
+            "title": "Ueno Christmas Market: Tokyo Christmas Advent",
+            "description": "Fukuoka's incredibly popular Christmas event comes to Tokyo.",
+            "date": "Nov 6\n\t\t\t\t\t~\n\t\t\t\t\tDec 25",
+            "link": "https:\/\/tokyocheapo.com\/events\/events\/christmas-advent-tokyo\/",
+            "raw_text": "Nov 6 ~ Dec 25 Ueno Christmas Market: Tokyo Christmas Advent Fukuoka's incredibly popular Christmas event comes to Tokyo. Read more 12:00pm – 11:00pm Free Illumination Market Ueno"
+        },
+        {
+            "title": "Tokyo Disney Christmas",
+            "description": "Sparkling decorations and seasonal shows – that and more at Tokyo Disneyland this festive season.",
+            "date": "Nov 11\n\t\t\t\t\t~\n\t\t\t\t\tDec 25",
+            "link": "https:\/\/tokyocheapo.com\/events\/events\/tokyo-disney-christmas\/",
+            "raw_text": "Nov 11 ~ Dec 25 Tokyo Disney Christmas Sparkling decorations and seasonal shows – that and more at Tokyo Disneyland this festive season. Read more Festival Illumination Urayasu"
+        },
+        {
+            "title": "Ark Hills Christmas",
+            "description": "Have a merry and musical Christmas.",
+            "date": "Nov 7\n\t\t\t\t\t~\n\t\t\t\t\tDec 25",
+            "link": "https:\/\/tokyocheapo.com\/events\/events\/ark-hills-christmas\/",
+            "raw_text": "Nov 7 ~ Dec 25 Ark Hills Christmas Have a merry and musical Christmas. Read more 8:00am – 11:30pm Free Illumination Market Akasaka"
         }
     ],
     "count": 24,
-    "generated_at": "2026-12-21T12:24:25+00:00"
+    "generated_at": "2026-12-22T12:12:12+00:00"
 }
