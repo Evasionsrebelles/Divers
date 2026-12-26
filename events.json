@@ -1,13 +1,6 @@
 {
     "events": [
         {
-            "title": "Candlelight Concert: The Lord of the Rings",
-            "description": "Howard Shore's Lord of the Rings music by candlelight in Ginza on Christmas Day.",
-            "date": "Fri, Dec\n\t\t\t\t25",
-            "link": "https:\/\/tokyocheapo.com\/events\/events\/candlelight-concert-the-lord-of-the-rings\/",
-            "raw_text": "Fri, Dec 25 Featured Candlelight Concert: The Lord of the Rings Howard Shore's Lord of the Rings music by candlelight in Ginza on Christmas Day. Read more 5:00pm – 6:00pm ¥4,800 – ¥9,350 Music Ginza"
-        },
-        {
             "title": "Ginza Sumo Show with Dinner",
             "description": "Experience sumo culture and Japanese cuisine in Ginza.",
             "date": "Dec 16\n\t\t\t\t\t~\n\t\t\t\t\tJan 6 2027",
@@ -29,146 +22,153 @@
             "raw_text": "Nov 25 ~ Mar 21 2027 Featured Tim Burton’s Labyrinth The weird and wonderful worlds of Edward Scissorhands, Beetlejuice, and The Nightmare Before Christmas have landed in Toyosu for the winter. Tim Burton’s Labyrinth, the immersive … Read more ¥2,200 – ¥10,000 Art Toyosu"
         },
         {
-            "title": "Chiikawa Christmas Market",
-            "description": "Celebrate Christmas with Chiikawa, Hachiware, and Usagi in Makuhari.",
-            "date": "Nov 24\n\t\t\t\t\t~\n\t\t\t\t\tDec 25",
-            "link": "https:\/\/tokyocheapo.com\/events\/events\/chiikawa-christmas-market\/",
-            "raw_text": "Nov 24 ~ Dec 25 Chiikawa Christmas Market Celebrate Christmas with Chiikawa, Hachiware, and Usagi in Makuhari. Read more 11:00am – 9:00pm ¥1,200 – ¥2,800 Anime Market Chiba Makuhari"
+            "title": "Odaiba Rainbow Fireworks",
+            "description": "Odaiba Rainbow Fireworks is a rare winter fireworks event held every Saturday in December.",
+            "date": "Dec 5\n\t\t\t\t\t~\n\t\t\t\t\tDec 26",
+            "link": "https:\/\/tokyocheapo.com\/events\/events\/odaiba-rainbow-fireworks\/",
+            "raw_text": "Dec 5 ~ Dec 26 Odaiba Rainbow Fireworks ★ Staff recommendation Odaiba Rainbow Fireworks is a rare winter fireworks event held every Saturday in December. Read more Free Fireworks Odaiba"
         },
         {
-            "title": "Yokohama Kannai Ballpark Xmas Market",
-            "description": "A free German-style Christmas market and illumination in Yokohama Park, next to the baseball stadium.",
-            "date": "Nov 20\n\t\t\t\t\t~\n\t\t\t\t\tDec 25",
-            "link": "https:\/\/tokyocheapo.com\/events\/events\/yokohama-kannai-ballpark-xmas-market\/",
-            "raw_text": "Nov 20 ~ Dec 25 Yokohama Kannai Ballpark Xmas Market A free German-style Christmas market and illumination in Yokohama Park, next to the baseball stadium. Read more 11:00am – 9:00pm Free Market Kannai"
+            "title": "Candlelight Concert: A Tribute to Joe Hisaishi (Studio Ghibli)",
+            "description": "Warm up with candlelight and your favorite songs from Studio Ghibli composer Joe Hisaishi.",
+            "date": "Sat, Dec\n\t\t\t\t26",
+            "link": "https:\/\/tokyocheapo.com\/events\/events\/candlelight-concert-joe-hisaishi\/",
+            "raw_text": "Sat, Dec 26 Candlelight Concert: A Tribute to Joe Hisaishi (Studio Ghibli) ★ Staff recommendation Warm up with candlelight and your favorite songs from Studio Ghibli composer Joe Hisaishi. Read more 3:00pm – 4:05pm ¥4,200 – ¥9,800 Anime Illumination Music Ginza"
         },
         {
-            "title": "The Holiday Scene Christmas Market in Shinjuku",
-            "description": "A movie-themed Christmas market on a rooftop right above Shinjuku Station.",
-            "date": "Dec 1\n\t\t\t\t\t~\n\t\t\t\t\tDec 25",
-            "link": "https:\/\/tokyocheapo.com\/events\/events\/the-holiday-scene-christmas-market\/",
-            "raw_text": "Dec 1 ~ Dec 25 The Holiday Scene Christmas Market in Shinjuku A movie-themed Christmas market on a rooftop right above Shinjuku Station. Read more ¥500 – ¥1,000 Market Shinjuku"
+            "title": "Candlelight: A Night of Christmas Classics",
+            "description": "Beat the Christmas chill with the classic sounds of Santa Claus.",
+            "date": "Sat, Dec\n\t\t\t\t26",
+            "link": "https:\/\/tokyocheapo.com\/events\/events\/candlelight-a-night-of-christmas-classics\/",
+            "raw_text": "Sat, Dec 26 Candlelight: A Night of Christmas Classics Beat the Christmas chill with the classic sounds of Santa Claus. Read more 5:30pm – 6:30pm ¥5,350 – ¥9,800 Music Ginza"
         },
         {
-            "title": "Tōbu Ikebukuro Christmas Market",
-            "description": "A free rooftop Christmas market with mulled wine and s'mores, right above Ikebukuro Station.",
-            "date": "Nov 7\n\t\t\t\t\t~\n\t\t\t\t\tDec 25",
-            "link": "https:\/\/tokyocheapo.com\/events\/events\/tobu-ikebukuro-christmas-market\/",
-            "raw_text": "Nov 7 ~ Dec 25 Tōbu Ikebukuro Christmas Market A free rooftop Christmas market with mulled wine and s'mores, right above Ikebukuro Station. Read more 11:00am – 9:00pm Free Market Ikebukuro"
+            "title": "Furusato Tokyo Ouen Festival (Christmas Market)",
+            "description": "A winter market promoting Japan's hometown tax program.",
+            "date": "Dec 11\n\t\t\t\t\t~\n\t\t\t\t\tDec 27",
+            "link": "https:\/\/tokyocheapo.com\/events\/events\/furusato-tokyo-ouen-festival-christmas-market\/",
+            "raw_text": "Dec 11 ~ Dec 27 Furusato Tokyo Ouen Festival (Christmas Market) A winter market promoting Japan's hometown tax program. Read more Free Market Yoyogi"
         },
         {
-            "title": "Sanrio Puroland Christmas",
-            "description": "Help Santa get ready with Hello Kitty: a new light show, a free Kuma no Gakkō stamp rally and a closing-time dance.",
-            "date": "Nov 6\n\t\t\t\t\t~\n\t\t\t\t\tDec 25",
-            "link": "https:\/\/tokyocheapo.com\/events\/events\/sanrio-puroland-christmas\/",
-            "raw_text": "Nov 6 ~ Dec 25 Sanrio Puroland Christmas Help Santa get ready with Hello Kitty: a new light show, a free Kuma no Gakkō stamp rally and a closing-time dance. Read more ¥2,500 – ¥6,600 Anime Show Tama"
+            "title": "Ohi Racecourse Flea Market",
+            "description": "One of the biggest flea markets in Tokyo, there's almost nothing you won't be able to find amongst the rows of stalls and tarps. Feel free to haggle while you hunt, it's all part of the appeal …",
+            "date": "Dec 26\n\t\t\t\t\t~\n\t\t\t\t\tDec 27",
+            "link": "https:\/\/tokyocheapo.com\/events\/events\/ohi-racecourse-flea-market\/",
+            "raw_text": "Dec 26 ~ Dec 27 Ohi Racecourse Flea Market One of the biggest flea markets in Tokyo, there's almost nothing you won't be able to find amongst the rows of stalls and tarps. Feel free to haggle while you hunt, it's all part of the appeal … Read more 8:45am – 2:15pm Free Market Oimachi Ōmori"
         },
         {
-            "title": "Takanawa Gateway City Christmas",
-            "description": "Takanawa Gateway City goes all festive, with a parade, seasonal lights, and two weekends of food trucks and free live music in Gateway Park. What to expect Takanawa Gateway is one of the three …",
-            "date": "Nov 19\n\t\t\t\t\t~\n\t\t\t\t\tDec 25",
-            "link": "https:\/\/tokyocheapo.com\/events\/events\/takanawa-gateway-city-christmas\/",
-            "raw_text": "Nov 19 ~ Dec 25 Takanawa Gateway City Christmas Takanawa Gateway City goes all festive, with a parade, seasonal lights, and two weekends of food trucks and free live music in Gateway Park. What to expect Takanawa Gateway is one of the three … Read more Free Illumination Market Music Takanawa"
+            "title": "Tokyo Romantic Flea Market",
+            "description": "Enjoy a sweet stroll around this antique Tokyo Flea Market.",
+            "date": "Sun, Dec\n\t\t\t\t27",
+            "link": "https:\/\/tokyocheapo.com\/events\/events\/tokyo-romantic-flea-market\/",
+            "raw_text": "Sun, Dec 27 Tokyo Romantic Flea Market Enjoy a sweet stroll around this antique Tokyo Flea Market. Read more 10:00am – 4:00pm Free Market Ariake Oshiage Shibuya"
         },
         {
-            "title": "Garlic Christmas at Okubo Park",
-            "description": "It’s objectively true that everyone loves garlic and everyone loves Christmas. So when you put the two together, it’s going to be delicious. What to expect It’s not huge, but …",
-            "date": "Dec 2\n\t\t\t\t\t~\n\t\t\t\t\tDec 25",
-            "link": "https:\/\/tokyocheapo.com\/events\/events\/garlic-christmas\/",
-            "raw_text": "Dec 2 ~ Dec 25 Garlic Christmas at Okubo Park It’s objectively true that everyone loves garlic and everyone loves Christmas. So when you put the two together, it’s going to be delicious. What to expect It’s not huge, but … Read more 11:00am – 9:00pm Free Festival Food Okubo"
+            "title": "Sumida Luminous Night Garden at Kyū-Yasuda Teien",
+            "description": "Autumn leaves and a lit-up pond in an old feudal lord's garden, a short walk from Ryōgoku Station. Free entry.",
+            "date": "Nov 19\n\t\t\t\t\t~\n\t\t\t\t\tDec 27",
+            "link": "https:\/\/tokyocheapo.com\/events\/events\/sumida-night-garden\/",
+            "raw_text": "Nov 19 ~ Dec 27 Sumida Luminous Night Garden at Kyū-Yasuda Teien Autumn leaves and a lit-up pond in an old feudal lord's garden, a short walk from Ryōgoku Station. Free entry. Read more 4:30pm – 8:00pm Free Nature Ryogoku"
         },
         {
-            "title": "Shibuya Scramble Christmas",
-            "description": "Who knew Shibuya could shine brighter?",
-            "date": "Nov 5\n\t\t\t\t\t~\n\t\t\t\t\tDec 25",
-            "link": "https:\/\/tokyocheapo.com\/events\/events\/shibuya-scramble-christmas\/",
-            "raw_text": "Nov 5 ~ Dec 25 Shibuya Scramble Christmas Who knew Shibuya could shine brighter? Read more ¥1,200 – ¥3,700 Shibuya"
+            "title": "Starlight Illumination at Shinrin Kōen",
+            "description": "550,000 bulbs strung through the trees of Saitama’s huge national park. What to expect Light and Forest Story runs in three chapters at Musashi Kyūryō National Government Park, starting …",
+            "date": "Dec 12\n\t\t\t\t\t~\n\t\t\t\t\tDec 27",
+            "link": "https:\/\/tokyocheapo.com\/events\/events\/shinrin-koen-starlight-illumination\/",
+            "raw_text": "Dec 12 ~ Dec 27 Starlight Illumination at Shinrin Kōen 550,000 bulbs strung through the trees of Saitama’s huge national park. What to expect Light and Forest Story runs in three chapters at Musashi Kyūryō National Government Park, starting … Read more 4:00pm – 8:30pm ¥450 (at the door) Illumination Kumagaya"
         },
         {
-            "title": "Marunouchi Street Park Christmas Market",
-            "description": "Have a cozy Christmas in Marunouchi.",
-            "date": "Nov 12\n\t\t\t\t\t~\n\t\t\t\t\tDec 25",
-            "link": "https:\/\/tokyocheapo.com\/events\/events\/marunouchi-christmas-market\/",
-            "raw_text": "Nov 12 ~ Dec 25 Marunouchi Street Park Christmas Market Have a cozy Christmas in Marunouchi. Read more 11:00am – 10:00pm Free Festival Market Marunouchi Yurakucho"
+            "title": "Hanayashiki Christmas",
+            "description": "Dance along to Christmas songs at the retro Asakusa amusement park.",
+            "date": "Dec 5\n\t\t\t\t\t~\n\t\t\t\t\tDec 27",
+            "link": "https:\/\/tokyocheapo.com\/events\/events\/hanayashiki-christmas\/",
+            "raw_text": "Dec 5 ~ Dec 27 Hanayashiki Christmas Dance along to Christmas songs at the retro Asakusa amusement park. Read more 1:00pm ¥1,600 (at the door) Festival Asakusa"
         },
         {
-            "title": "Omohara Christmas Illuminations",
-            "description": "Tokyu Plaza Omotesandō's rooftop forest goes green for Christmas.",
-            "date": "Dec 16\n\t\t\t\t\t~\n\t\t\t\t\tDec 25",
-            "link": "https:\/\/tokyocheapo.com\/events\/events\/omohara-christmas-illuminations\/",
-            "raw_text": "Dec 16 ~ Dec 25 Omohara Christmas Illuminations Tokyu Plaza Omotesandō's rooftop forest goes green for Christmas. Read more 5:30pm – 10:30pm Free Illumination Harajuku"
+            "title": "Omotesandō Illumination",
+            "description": "Walking in a winter wonderland indeed, this stretch of Omotesandō's busy street lit up will have you feeling Christmassy in no time.",
+            "date": "Dec 1\n\t\t\t\t\t~\n\t\t\t\t\tDec 27",
+            "link": "https:\/\/tokyocheapo.com\/events\/events\/omotesando-illuminations\/",
+            "raw_text": "Dec 1 ~ Dec 27 Omotesandō Illumination Walking in a winter wonderland indeed, this stretch of Omotesandō's busy street lit up will have you feeling Christmassy in no time. Read more 5:00pm – 10:00pm Free Illumination Omotesandō"
         },
         {
-            "title": "Ueno Christmas Market: Tokyo Christmas Advent",
-            "description": "Fukuoka's incredibly popular Christmas event comes to Tokyo.",
-            "date": "Nov 6\n\t\t\t\t\t~\n\t\t\t\t\tDec 25",
-            "link": "https:\/\/tokyocheapo.com\/events\/events\/christmas-advent-tokyo\/",
-            "raw_text": "Nov 6 ~ Dec 25 Ueno Christmas Market: Tokyo Christmas Advent Fukuoka's incredibly popular Christmas event comes to Tokyo. Read more 12:00pm – 11:00pm Free Illumination Market Ueno"
+            "title": "Shibuya Blue Cave Illumination",
+            "description": "Join the milling crowds walking through streets lined with trees of brilliant blue.",
+            "date": "Dec 11\n\t\t\t\t\t~\n\t\t\t\t\tDec 27",
+            "link": "https:\/\/tokyocheapo.com\/events\/events\/shibuya-blue-cave-illumination\/",
+            "raw_text": "Dec 11 ~ Dec 27 Shibuya Blue Cave Illumination Join the milling crowds walking through streets lined with trees of brilliant blue. Read more 5:00pm – 10:00pm Free Illumination Shibuya"
         },
         {
-            "title": "Tokyo Disney Christmas",
-            "description": "Sparkling decorations and seasonal shows – that and more at Tokyo Disneyland this festive season.",
-            "date": "Nov 11\n\t\t\t\t\t~\n\t\t\t\t\tDec 25",
-            "link": "https:\/\/tokyocheapo.com\/events\/events\/tokyo-disney-christmas\/",
-            "raw_text": "Nov 11 ~ Dec 25 Tokyo Disney Christmas Sparkling decorations and seasonal shows – that and more at Tokyo Disneyland this festive season. Read more Festival Illumination Urayasu"
+            "title": "Naritasan Kawagoe Betsuin Flea Market",
+            "description": "Hunt for bargains in Little Edo.",
+            "date": "Mon, Dec\n\t\t\t\t28",
+            "link": "https:\/\/tokyocheapo.com\/events\/events\/naritasan-kawagoe-betsuin-flea-market\/",
+            "raw_text": "Mon, Dec 28 Naritasan Kawagoe Betsuin Flea Market Hunt for bargains in Little Edo. Read more 6:00am – 2:00pm Free Market Kawagoe"
         },
         {
-            "title": "Ark Hills Christmas",
-            "description": "Have a merry and musical Christmas.",
-            "date": "Nov 7\n\t\t\t\t\t~\n\t\t\t\t\tDec 25",
-            "link": "https:\/\/tokyocheapo.com\/events\/events\/ark-hills-christmas\/",
-            "raw_text": "Nov 7 ~ Dec 25 Ark Hills Christmas Have a merry and musical Christmas. Read more 8:00am – 11:30pm Free Illumination Market Akasaka"
+            "title": "Yokohama Winter Illuminations (Yorunoyo)",
+            "description": "Yokohama's waters come to life with these uniquely breathtaking illuminations.",
+            "date": "Dec 4\n\t\t\t\t\t~\n\t\t\t\t\tDec 30",
+            "link": "https:\/\/tokyocheapo.com\/events\/events\/yokohama-winter-illumination\/",
+            "raw_text": "Dec 4 ~ Dec 30 Yokohama Winter Illuminations (Yorunoyo) Yokohama's waters come to life with these uniquely breathtaking illuminations. Read more 5:00pm – 9:05pm Free Illumination Yokohama"
         },
         {
-            "title": "Keyaki Hiroba Christmas Market",
-            "description": "This Saitama Christmas market is just 40 minutes from Shinjuku Station.",
-            "date": "Dec 11\n\t\t\t\t\t~\n\t\t\t\t\tDec 25",
-            "link": "https:\/\/tokyocheapo.com\/events\/events\/tama-ari-town-christmas\/",
-            "raw_text": "Dec 11 ~ Dec 25 Keyaki Hiroba Christmas Market This Saitama Christmas market is just 40 minutes from Shinjuku Station. Read more 12:00pm – 9:00pm Free Illumination Market Saitama City"
+            "title": "Free Matcha Tasting in Asakusa",
+            "description": "Free 90-minute matcha tasting and whisking sessions at Musashi Experience Asakusa on December 29 and 30, 2026. Book ahead by email.",
+            "date": "Dec 29\n\t\t\t\t\t~\n\t\t\t\t\tDec 30",
+            "link": "https:\/\/tokyocheapo.com\/events\/events\/free-matcha-tasting-in-asakusa\/",
+            "raw_text": "Dec 29 ~ Dec 30 Free Matcha Tasting in Asakusa Free 90-minute matcha tasting and whisking sessions at Musashi Experience Asakusa on December 29 and 30, 2026. Book ahead by email. Read more Free Food Workshop Asakusa"
         },
         {
-            "title": "Cocoon City Christmas Market",
-            "description": "With a roster of rotating stalls, it's a different market each time.",
-            "date": "Nov 7\n\t\t\t\t\t~\n\t\t\t\t\tDec 25",
-            "link": "https:\/\/tokyocheapo.com\/events\/events\/cocoon-city-christmas-market\/",
-            "raw_text": "Nov 7 ~ Dec 25 Cocoon City Christmas Market With a roster of rotating stalls, it's a different market each time. Read more 12:00pm – 10:00pm Free Market Saitama City"
+            "title": "Arte Tokyo: Tokyo International Festival of Arts and Culture 2026",
+            "description": "Contemporary art, architecture, music, circus, and illuminations across the city.",
+            "date": "Oct 10\n\t\t\t\t\t~\n\t\t\t\t\tDec 31",
+            "link": "https:\/\/tokyocheapo.com\/events\/events\/arte-tokyo\/",
+            "raw_text": "Oct 10 ~ Dec 31 Arte Tokyo: Tokyo International Festival of Arts and Culture 2026 Contemporary art, architecture, music, circus, and illuminations across the city. Read more Festival Hibiya Marunouchi Odaiba"
         },
         {
-            "title": "Moomin Valley Park Christmas",
-            "description": "The Moomins, famously, have no idea what Christmas is.",
-            "date": "Oct 31\n\t\t\t\t\t~\n\t\t\t\t\tDec 25",
-            "link": "https:\/\/tokyocheapo.com\/events\/events\/moomin-valley-park-christmas\/",
-            "raw_text": "Oct 31 ~ Dec 25 Moomin Valley Park Christmas The Moomins, famously, have no idea what Christmas is. Read more ¥3,900 (advance sales)¥4,300 (at the door) Festival Hanno"
+            "title": "Tokyo New Year’s Eve ’26\/27 Countdown in Odaiba",
+            "description": "Tokyo’s official New Year’s Eve party moves to the waterfront this year. Ring in the new year at Odaiba Marine Park, with Rainbow Bridge in the background. What to expect The Tokyo …",
+            "date": "Thu, Dec\n\t\t\t\t31",
+            "link": "https:\/\/tokyocheapo.com\/events\/events\/tokyo-new-years-eve-countdown-odaiba\/",
+            "raw_text": "Thu, Dec 31 Tokyo New Year’s Eve ’26\/27 Countdown in Odaiba Tokyo’s official New Year’s Eve party moves to the waterfront this year. Ring in the new year at Odaiba Marine Park, with Rainbow Bridge in the background. What to expect The Tokyo … Read more 10:15pm – 12:10am Free Fireworks Party Show Odaiba"
         },
         {
-            "title": "Shinagawa Illuminations",
-            "description": "Lights, lasers, and cosmic motifs abound at this illuminations event in Shinagawa.",
-            "date": "Early ~ Late Dec",
-            "link": "https:\/\/tokyocheapo.com\/events\/events\/shinagawa-illuminations\/",
-            "raw_text": "Early ~ Late Dec Shinagawa Illuminations Lights, lasers, and cosmic motifs abound at this illuminations event in Shinagawa. Read more 5:00pm – 10:00pm Free Illumination Shinagawa"
+            "title": "Tokyo Beach Reflections: Projection Mapping in Odaiba",
+            "description": "For four nights this winter, the beach at Odaiba Marine Park turns into a screen. Tokyo Beach Reflections projects ukiyo-e scenes onto the sand over Christmas, then comes back on New …",
+            "date": "Dec 24\n\t\t\t\t\t~\n\t\t\t\t\tDec 31",
+            "link": "https:\/\/tokyocheapo.com\/events\/events\/tokyo-beach-reflections-odaiba\/",
+            "raw_text": "Dec 24 ~ Dec 31 Tokyo Beach Reflections: Projection Mapping in Odaiba For four nights this winter, the beach at Odaiba Marine Park turns into a screen. Tokyo Beach Reflections projects ukiyo-e scenes onto the sand over Christmas, then comes back on New … Read more 5:00pm – 10:00pm Free Show Odaiba"
         },
         {
-            "title": "Tokyo Skytree Dream Christmas 2026",
-            "description": "Snack on yuletide treats at the base of what might be Japan's biggest Christmas tree.",
-            "date": "Nov 5\n\t\t\t\t\t~\n\t\t\t\t\tDec 25",
-            "link": "https:\/\/tokyocheapo.com\/events\/events\/tokyo-sky-tree-dream-christmas\/",
-            "raw_text": "Nov 5 ~ Dec 25 Tokyo Skytree Dream Christmas 2026 Snack on yuletide treats at the base of what might be Japan's biggest Christmas tree. Read more 5:30pm – 10:00pm Free Illumination Oshiage"
+            "title": "New Year’s Eve Bell-Ringing at Zōjōji Temple",
+            "description": "Hear the temple bell ring 108 times under Tokyo Tower, or pay to take a swing yourself. It's all over before midnight now.",
+            "date": "Thu, Dec\n\t\t\t\t31",
+            "link": "https:\/\/tokyocheapo.com\/events\/events\/zojoji-new-years-eve-bell\/",
+            "raw_text": "Thu, Dec 31 New Year’s Eve Bell-Ringing at Zōjōji Temple Hear the temple bell ring 108 times under Tokyo Tower, or pay to take a swing yourself. It's all over before midnight now. Read more 9:30pm – 11:00pm Free Festival Shiba Shibakoen"
         },
         {
-            "title": "Tokyo Christmas Market 2026",
-            "description": "Wander through the crowds with delicious German snacks and drinks, while live music and illuminations really embrace the Yule spirit.",
-            "date": "Nov 20\n\t\t\t\t\t~\n\t\t\t\t\tDec 25",
-            "link": "https:\/\/tokyocheapo.com\/events\/events\/tokyo-christmas-market\/",
-            "raw_text": "Nov 20 ~ Dec 25 Tokyo Christmas Market 2026 Wander through the crowds with delicious German snacks and drinks, while live music and illuminations really embrace the Yule spirit. Read more ¥1,000 – ¥2,000 Market Shibakoen Toyosu"
+            "title": "Yokohama New Year’s Eve Celebrations",
+            "description": "Yokohama's way of ushering in the new year — with fireworks and ships.",
+            "date": "Thu, Dec\n\t\t\t\t31",
+            "link": "https:\/\/tokyocheapo.com\/events\/events\/yokohama-new-year\/",
+            "raw_text": "Thu, Dec 31 Yokohama New Year’s Eve Celebrations Yokohama's way of ushering in the new year — with fireworks and ships. Read more 11:30pm – 12:30am Free Fireworks Illumination Yokohama"
         },
         {
-            "title": "Roppongi Hills Christmas Market",
-            "description": "Throngs of people descend on this beautifully illuminated Christmas market. Enjoy a bite of stollen or some mulled wine while searching through stalls of traditionally made gifts and decorations.",
-            "date": "Nov 21\n\t\t\t\t\t~\n\t\t\t\t\tDec 25",
-            "link": "https:\/\/tokyocheapo.com\/events\/events\/roppongi-hills-christmas-market\/",
-            "raw_text": "Nov 21 ~ Dec 25 Roppongi Hills Christmas Market Throngs of people descend on this beautifully illuminated Christmas market. Enjoy a bite of stollen or some mulled wine while searching through stalls of traditionally made gifts and decorations. Read more 11:00am – 9:00pm Free Market Roppongi"
+            "title": "Odaiba Winter Illuminations 2026: TokyoBay Light Wish",
+            "description": "A free 40-meter tree of light in Symbol Promenade Park, plus Christmas displays at Odaiba’s malls and hotels.",
+            "date": "Nov 20\n\t\t\t\t\t~\n\t\t\t\t\tDec 31",
+            "link": "https:\/\/tokyocheapo.com\/events\/events\/odaiba-illuminations\/",
+            "raw_text": "Nov 20 ~ Dec 31 Odaiba Winter Illuminations 2026: TokyoBay Light Wish A free 40-meter tree of light in Symbol Promenade Park, plus Christmas displays at Odaiba’s malls and hotels. Read more 5:00pm – 10:00pm Free Illumination Odaiba"
+        },
+        {
+            "title": "Winter Comiket",
+            "description": "The winter edition of Comiket is one of Japan’s biggest comic-related events.",
+            "date": "Dec 29\n\t\t\t\t\t~\n\t\t\t\t\tDec 31",
+            "link": "https:\/\/tokyocheapo.com\/events\/events\/winter-comiket\/",
+            "raw_text": "Dec 29 ~ Dec 31 Winter Comiket The winter edition of Comiket is one of Japan’s biggest comic-related events. Read more 10:30am – 4:00pm ¥440 – ¥5,000 Trade Show Odaiba"
         }
     ],
     "count": 24,
-    "generated_at": "2026-12-25T11:50:32+00:00"
+    "generated_at": "2026-12-26T11:19:21+00:00"
 }
